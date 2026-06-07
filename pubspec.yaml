@@ -1,0 +1,59 @@
+name: sports_live_app
+description: Professional Live Sports & Cricket Streaming App
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^2.27.0
+  firebase_database: ^10.4.9
+  firebase_remote_config: ^4.3.8
+
+  # Video Player
+  better_player: ^0.0.84
+  chewie: ^1.7.4
+  video_player: ^2.8.3
+
+  # Ads - Google AdMob
+  google_mobile_ads: ^4.0.0
+
+  # UI & Utilities
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  lottie: ^3.1.0
+  flutter_svg: ^2.0.9
+  url_launcher: ^6.2.5
+  share_plus: ^7.2.2
+  connectivity_plus: ^5.0.2
+  fluttertoast: ^8.2.4
+  package_info_plus: ^5.0.1
+  shared_preferences: ^2.2.2
+  provider: ^6.1.1
+  http: ^1.2.0
+  webview_flutter: ^4.4.2
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/animations/
+  fonts:
+    - family: AppFont
+      fonts:
+        - asset: assets/fonts/Regular.ttf
+        - asset: assets/fonts/Bold.ttf
+          weight: 700

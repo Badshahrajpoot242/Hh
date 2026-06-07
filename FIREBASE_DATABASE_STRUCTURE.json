@@ -1,0 +1,150 @@
+{
+  "app_config": {
+    "app_name": "Sports Live",
+    "logo_url": "https://your-logo-url.com/logo.png",
+    "tagline": "Live Cricket & All Sports",
+    "primary_color": "#0f0f1a",
+    "accent_color": "#e94560",
+    "home_title": "LIVE SPORTS",
+    "home_subtitle": "Watch Cricket, Football & More",
+    "featured_banner_url": "https://your-banner.com/banner.jpg",
+    "featured_banner_link": "https://t.me/yourchannel",
+    "show_featured_banner": true,
+
+    "banner_ad_unit_id": "ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX",
+    "interstitial_ad_unit_id": "ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX",
+    "rewarded_ad_unit_id": "ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX",
+    "show_banner_ads": true,
+    "show_interstitial_ads": true,
+    "show_rewarded_ads": false,
+    "interstitial_ad_interval": 3,
+
+    "telegram_link": "https://t.me/yourchannel",
+    "whatsapp_link": "https://wa.me/923001234567",
+    "youtube_link": "https://youtube.com/yourchannel",
+    "website_link": "https://yourwebsite.com",
+
+    "maintenance_mode": false,
+    "maintenance_message": "App is under maintenance. Please try again later.",
+    "force_update": false,
+    "update_url": "https://play.google.com/store/apps/details?id=com.yourapp",
+    "update_message": "New version available! Please update for better experience.",
+    "current_version": "1.0.0"
+  },
+
+  "categories": {
+    "cricket": {
+      "name": "Cricket",
+      "icon_url": "https://img.icons8.com/color/48/cricket.png",
+      "color": "#4CAF50",
+      "is_active": true,
+      "order": 1
+    },
+    "football": {
+      "name": "Football",
+      "icon_url": "https://img.icons8.com/color/48/football2.png",
+      "color": "#2196F3",
+      "is_active": true,
+      "order": 2
+    },
+    "psl": {
+      "name": "PSL",
+      "icon_url": "https://img.icons8.com/color/48/cricket.png",
+      "color": "#9C27B0",
+      "is_active": true,
+      "order": 3
+    },
+    "ipl": {
+      "name": "IPL",
+      "icon_url": "https://img.icons8.com/color/48/cricket.png",
+      "color": "#FF9800",
+      "is_active": true,
+      "order": 4
+    },
+    "tennis": {
+      "name": "Tennis",
+      "icon_url": "https://img.icons8.com/color/48/tennis.png",
+      "color": "#F44336",
+      "is_active": true,
+      "order": 5
+    },
+    "basketball": {
+      "name": "Basketball",
+      "icon_url": "https://img.icons8.com/color/48/basketball.png",
+      "color": "#FF5722",
+      "is_active": true,
+      "order": 6
+    }
+  },
+
+  "matches": {
+    "match_001": {
+      "title": "Pakistan vs India - Test Match",
+      "subtitle": "Day 2 | Morning Session",
+      "team1_name": "Pakistan",
+      "team1_logo": "https://flagcdn.com/w80/pk.png",
+      "team2_name": "India",
+      "team2_logo": "https://flagcdn.com/w80/in.png",
+      "score_text": "PAK 287/4 (78.3) vs IND 220/10 (68.2)",
+      "thumbnail_url": "https://your-thumbnail.com/match1.jpg",
+      "category_id": "cricket",
+      "category_name": "Cricket",
+      "is_live": true,
+      "is_featured": true,
+      "is_hd": true,
+      "view_count": 15420,
+      "channels": {
+        "ch1": {
+          "name": "PTV Sports HD",
+          "stream_url": "https://your-stream-url.com/ptv.m3u8",
+          "type": "m3u8",
+          "is_working": true,
+          "order": 1,
+          "quality": "HD"
+        },
+        "ch2": {
+          "name": "Willow TV",
+          "stream_url": "https://your-stream-url.com/willow.m3u8",
+          "type": "m3u8",
+          "is_working": true,
+          "order": 2,
+          "quality": "SD"
+        },
+        "ch3": {
+          "name": "Star Sports",
+          "stream_url": "https://your-stream-url.com/star.m3u8",
+          "type": "m3u8",
+          "is_working": false,
+          "order": 3,
+          "quality": "FHD"
+        }
+      }
+    },
+    "match_002": {
+      "title": "Manchester City vs Arsenal",
+      "subtitle": "Premier League - Week 28",
+      "team1_name": "Man City",
+      "team1_logo": "https://your-logo.com/mancity.png",
+      "team2_name": "Arsenal",
+      "team2_logo": "https://your-logo.com/arsenal.png",
+      "score_text": "2 - 1 (68')",
+      "thumbnail_url": "https://your-thumbnail.com/match2.jpg",
+      "category_id": "football",
+      "category_name": "Football",
+      "is_live": true,
+      "is_featured": false,
+      "is_hd": true,
+      "view_count": 8320,
+      "channels": {
+        "ch1": {
+          "name": "Sky Sports",
+          "stream_url": "https://your-stream.com/sky.m3u8",
+          "type": "m3u8",
+          "is_working": true,
+          "order": 1,
+          "quality": "HD"
+        }
+      }
+    }
+  }
+}
